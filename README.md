@@ -1,3 +1,5 @@
+![Micro Lesson · 微课制作](assets/micro-lesson-overview.png)
+
 # micro-lesson · 微课制作
 
 把课程难点做成短微课。适用于微课选题、分镜、解说词、字幕、静帧视频合成与迁移练习。
