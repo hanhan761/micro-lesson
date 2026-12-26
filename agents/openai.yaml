@@ -1,0 +1,4 @@
+interface:
+  display_name: "微课制作"
+  short_description: "把课程难点做成短微课。适用于微课选题、分镜、解说词、字幕、静帧视频合成与迁移练习。"
+  default_prompt: "用 $micro-lesson 把这份课程材料做成微课制作示例，并列出待核验项。"
